@@ -1,0 +1,33 @@
+{
+  "sites": [],
+  "crawl": {
+    "enable": true,
+    "max_fails": 5,
+    "include_nodes": true,
+    "github": {
+      "enable": true,
+      "pages": 2,
+      "push_to": ["free"],
+      "exclude": "",
+      "exclude_repos": []
+    }
+  },
+  "groups": {
+    "free": {
+      "emoji": true,
+      "list_only": true,
+      "targets": {
+        "clash": "clash-output"
+      }
+    }
+  },
+  "storage": {
+    "engine": "local",
+    "items": {
+      "clash-output": {
+        "folder_id": "public",
+        "file_id": "clash.yaml"
+      }
+    }
+  }
+}
