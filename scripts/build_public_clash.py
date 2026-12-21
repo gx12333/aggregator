@@ -8,6 +8,8 @@ from __future__ import annotations
 
 import hashlib
 import sys
+from datetime import datetime
+from zoneinfo import ZoneInfo
 import urllib.request
 from pathlib import Path
 
@@ -116,8 +118,13 @@ def main() -> None:
 
     out = Path("public/clash.yaml")
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(yaml.safe_dump(profile, allow_unicode=True, sort_keys=False), encoding="utf-8")
-    print(f"Generated {out}: {len(collected)} structurally valid proxy entries")
+    generated_at = datetime.now(ZoneInfo("Asia/Shanghai")).isoformat(timespec="seconds")
+    yaml_text = yaml.safe_dump(profile, allow_unicode=True, sort_keys=False)
+    out.write_text(
+        f"# Generated at (Asia/Shanghai): {generated_at}\n" + yaml_text,
+        encoding="utf-8",
+    )
+    print(f"Generated {out}: {len(collected)} structurally valid proxy entries at {generated_at}")
 
 
 if __name__ == "__main__":
