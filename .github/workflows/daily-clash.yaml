@@ -36,7 +36,10 @@ jobs:
       - name: Generate QR code
         run: |
           python - <<'PY'
+          from datetime import datetime
           from pathlib import Path
+          from zoneinfo import ZoneInfo
+          from PIL import Image, ImageDraw, ImageFont
           import qrcode
           import yaml
 
@@ -47,8 +50,16 @@ jobs:
               raise SystemExit("No proxy entries; refusing to create a QR code.")
 
           url = "https://raw.githubusercontent.com/gx12333/aggregator/main/public/clash.yaml"
-          qrcode.make(url).save("public/subscribe.png")
-          print(f"QR generated; structurally valid entries: {len(proxies)}")
+          generated_at = datetime.now(ZoneInfo("Asia/Shanghai")).strftime("%Y-%m-%d %H:%M:%S")
+          qr = qrcode.make(url).convert("RGB")
+          canvas = Image.new("RGB", (qr.width, qr.height + 52), "white")
+          canvas.paste(qr, (0, 52))
+          draw = ImageDraw.Draw(canvas)
+          font = ImageFont.load_default()
+          label = f"Generated (Asia/Shanghai): {generated_at}"
+          draw.text((10, 16), label, fill="black", font=font)
+          canvas.save("public/subscribe.png")
+          print(f"QR generated at {generated_at}; structurally valid entries: {len(proxies)}")
           PY
 
       - name: Commit subscription and QR code
