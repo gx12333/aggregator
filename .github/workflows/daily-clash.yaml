@@ -1,0 +1,69 @@
+name: Daily Clash subscription and QR
+
+on:
+  schedule:
+    # 08:30 Asia/Taipei (UTC+8)
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-clash
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Taipei
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      LOCAL_BASEDIR: ${{ github.workspace }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          pip install "qrcode[pil]"
+
+      - name: Crawl and generate Clash subscription
+        run: python -u subscribe/process.py --server subscribe/config.json --overwrite
+
+      - name: Generate QR code
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import qrcode
+
+          subscription = Path("public/clash.yaml")
+          if not subscription.is_file() or not subscription.read_text(encoding="utf-8").strip():
+              raise SystemExit("No non-empty Clash subscription was generated; refusing to create a QR code.")
+
+          url = "https://raw.githubusercontent.com/gx12333/aggregator/main/public/clash.yaml"
+          Path("public").mkdir(parents=True, exist_ok=True)
+          qrcode.make(url).save("public/subscribe.png")
+          print("QR code generated for:", url)
+          PY
+
+      - name: Commit subscription and QR code
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/clash.yaml public/subscribe.png
+          if git diff --cached --quiet; then
+            echo "No subscription changes to commit."
+          else
+            git commit -m "chore: refresh daily Clash subscription and QR"
+            git push
+          fi
