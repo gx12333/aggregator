@@ -1,0 +1,2834 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+proxies:
+- auth: github.com/Alvin9999-newpac/fanqiang
+  name: '[0.5MB/s][722ms] [freeSub#389] D🔴🇫🇷[🎬🤖📺🎭]_dokng.com_5f7d8'
+  password: github.com/Alvin9999-newpac/fanqiang
+  port: 43115
+  server: 62.210.147.2
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  type: hysteria2
+  udp: true
+- name: '[0.38MB/s][1091ms] 🇳🇱 荷兰 | NLD 5'
+  server: 195.133.24.124
+  port: 443
+  type: hysteria2
+  password: OD6gGbGU9a
+  auth: OD6gGbGU9a
+  sni: hys26.wba-pn.ru
+  skip-cert-verify: true
+- name: '[0.36MB/s][827ms] 🇭🇰 香港 | HKG 2'
+  server: hk.mjhy2.com
+  port: 1443
+  type: hysteria2
+  password: dd1fd40d-7e11-43ee-8460-94a4170ccdc8
+  auth: dd1fd40d-7e11-43ee-8460-94a4170ccdc8
+  skip-cert-verify: true
+- name: '[0.34MB/s][750ms] 🇳🇱 荷兰 | NLD 8'
+  server: cloudflare.dev
+  port: 443
+  type: vless
+  uuid: a30a3f37-1ab2-46bd-8c6b-a26d7c775f2a
+  tls: true
+  servername: grc.ccwu.cc
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: grc.ccwu.cc
+- name: '[0.33MB/s][967ms] 🇱🇹 立陶宛 | LTU'
+  server: lit9.helper-internet.com
+  port: 443
+  type: vless
+  uuid: ae8e0f7d-b661-41ca-b55d-d8c383adb2f8
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: W-zf_ncm9sYALF5EqvUsxqTkYGdAw-tQczT2SqwVMGE
+    short-id: ff776ff77be48b88
+  servername: lit9.helper-internet.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.31MB/s][1796ms] 🇳🇱 荷兰 | NLD 9'
+  server: skk.moe
+  port: 443
+  type: vless
+  uuid: a30a3f37-1ab2-46bd-8c6b-a26d7c775f2a
+  tls: true
+  servername: grc.ccwu.cc
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: grc.ccwu.cc
+  udp: true
+- name: '[0.3MB/s][587ms] [freeSub#042] C🟠🇺🇸[🎬🤖📺🎭]_dokng.com_e3d9a'
+  port: 2013
+  server: 20.191.96.204
+  type: http
+- alpn:
+  - h3
+  auth: OD6gGbGU9a
+  name: '[0.28MB/s][298ms] [freeSub#326] A🟢🇨🇿[🎬🤖📺🎭]_dokng.com_0a410'
+  password: OD6gGbGU9a
+  port: 443
+  server: hys26.wba-pn.ru
+  skip-cert-verify: true
+  type: hysteria2
+- auth: 45f770f0-4d77-458d-8f94-d8d7e15d3ef1
+  name: '[0.27MB/s][820ms] [freeSub#428] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_c757a'
+  password: 45f770f0-4d77-458d-8f94-d8d7e15d3ef1
+  port: 35193
+  server: 40t1.wxgqlfx.vip
+  skip-cert-verify: true
+  sni: 40t1.wxgqlfx.vip
+  type: hysteria2
+  udp: true
+- name: '[0.26MB/s][590ms] 🇺🇸 美国 | USA 5'
+  server: 45.33.107.60
+  port: 10974
+  type: vless
+  uuid: da249715-4a6f-4873-ac3d-260f2b6e0065
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: rQHsnXffkul9uYK50Efqzu-KBZ6ZwKNZts86r8u3iEw
+    short-id: a727f329ba2a22
+  servername: www.intel.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '[0.24MB/s][497ms] [freeSub#025] C🟠🇩🇪[🎬🤖📺🎭]_dokng.com_6057b'
+  password: nBUnNjOjb/9X9+Vprc/AkrCNcCbkHhNLQehcSFfrS9M=
+  port: 59924
+  server: 130.61.84.183
+  type: ss
+- name: '[0.23MB/s][1998ms] 🇺🇸 美国 | USA 23'
+  server: 192.81.131.225
+  port: 11256
+  type: vless
+  uuid: 4817e138-8370-4fdd-aa59-36a6ec0247e2
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: TgKDlrMB3_LCRs_WBX4OMnt87rPc4XVqaPhEAtoXhDc
+    short-id: 352a7bbcc1ceeb
+  servername: www.tesla.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.21MB/s][1448ms] 🇩🇪 德国 | DEU'
+  server: 79.76.111.162
+  port: 59924
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 4DVAG9NsTUzTh92HBVoFkMfiynB9a44tbm2jMaCwL5o=
+  udp: true
+- name: '[0.2MB/s][559ms] 🇳🇱 荷兰 | NLD 6'
+  server: 141.148.237.3
+  port: 62145
+  type: vless
+  uuid: 8fb65472-5957-4f64-ba2d-b5812b2f155a
+  tls: false
+  network: tcp
+  udp: true
+- name: '[0.2MB/s][624ms] 🇯🇵 日本 | JPN'
+  server: 52.197.69.21
+  port: 16205
+  type: vless
+  uuid: 3927f763-dc90-4053-a912-318de0dc6c03
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: antFLxN2FVR4W3xuriF20IyIy78Njg4W65kqlSxDqDg
+    short-id: 98697585244e
+  servername: www.sony.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '[0.17MB/s][531ms] [freeSub#083] C🟠🇬🇧[🎬🤖📺🎭]_dokng.com_6c311'
+  password: IrAOLcmiZJ3pvgUluPeP0O59kPd6FLCTr1thF8LfKXU=
+  port: 61312
+  server: 129.151.85.23
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '[0.14MB/s][434ms] [freeSub#037] C🟠🇩🇪[🎬🤖📺🎭]_dokng.com_19eaa'
+  password: t6L2d1ZjOdzQU4fn680FJUbIrKvpNzDdzNDnU1m1Z4k=
+  port: 59924
+  server: 130.61.81.43
+  type: ss
+- name: '[0.14MB/s][645ms] 🇯🇵 日本 | JPN 6'
+  server: 43.206.235.72
+  port: 15476
+  type: vless
+  uuid: fa0286aa-e023-4f20-b634-e61e1e8c32aa
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: PxNPEPC__Sfi1XH112Dj3H5kvFJZr3ckhi6oRwr4TmU
+    short-id: db1331e5c9c3f0
+  servername: www.nvidia.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.14MB/s][873ms] 🇺🇸 美国 | USA 22'
+  server: 172.236.252.35
+  port: 46645
+  type: vless
+  uuid: 3b769a8b-1c42-4c1d-9113-f90e81019c42
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: eKBdozYN5nEXV3nGPsKSjHkrzc4BsFrOntoq0QsD7hE
+    short-id: 257df5aa7bfbe5c2
+  servername: www.sony.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.13MB/s][762ms] 🇸🇬 新加坡 | SGP 21'
+  server: 47.131.253.190
+  port: 11380
+  type: vless
+  uuid: b0706a50-eef2-4e24-a6ff-d5b6f4caa6a2
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: bzaY4qrM0s4IwkWQDuTejvp_bohgLUntQHykOVA62lU
+    short-id: 3f481ad0d48d
+  servername: www.tesla.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.13MB/s][772ms] 🇭🇰 香港 | HKG 3'
+  server: hk2-r.link-t7.com
+  port: 10127
+  type: vless
+  uuid: 690FC783-6CE9-4137-8559-40DBA8EDAD31
+  tls: true
+  reality-opts:
+    public-key: wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE
+    short-id: 686c0ef0
+  servername: s0.awsstatic.com
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: update
+  udp: true
+- name: '[0.12MB/s][808ms] [freeSub#132] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_6e941'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '[0.11MB/s][516ms] [freeSub#050] C🟠🇬🇧[🎬🤖📺🎭]_dokng.com_46d20'
+  password: OhJ+o+jqsyaohqiWcu/vD8tSPwbeclDci6Iw6Nz1aaY=
+  port: 61312
+  server: 144.24.230.85
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '[0.1MB/s][490ms] [freeSub#016] C🟠🇬🇧[🎬🤖📺🎭]_dokng.com_1a292'
+  password: aJDDrOnNoK7sY+Nppl9cwE3IsZKyeANsnXUcJETinYU=
+  port: 61312
+  server: 144.24.228.8
+  type: ss
+- name: '[0.1MB/s][496ms] 🇬🇧 英国 | GBR 5'
+  server: 18.171.210.5
+  port: 443
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: '[0.1MB/s][1981ms] 🇳🇱 荷兰 | NLD 7'
+  server: 69.46.46.123
+  port: 443
+  type: vless
+  uuid: ccaf200f-e758-7629-152a-fcf7333d3d3a
+  tls: true
+  alpn:
+  - http/1.1
+  servername: norl-production-dc09.up.railway.app
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws/ccaf200f-e758-7629-152a-fcf7333d3d3a
+    headers:
+      Host: norl-production-dc09.up.railway.app
+  udp: true
+- name: '[0.1MB/s][2257ms] 🇺🇸 美国 | USA 9'
+  server: 192.155.87.188
+  port: 10092
+  type: vless
+  uuid: a0b4d03b-b561-46aa-96f6-d03fa222a65e
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: EUpz9wKWgGn74jxYUKDbk87UwDGEYeCiaZg13m36ki0
+    short-id: e482c0320674c651
+  servername: www.amd.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.09MB/s][501ms] 🇳🇱 荷兰 | NLD'
+  server: 92.5.228.242
+  port: 62145
+  type: vless
+  uuid: 8fb65472-5957-4f64-ba2d-b5812b2f155a
+  tls: false
+  network: tcp
+  udp: true
+- name: '[0.09MB/s][514ms] [freeSub#054] C🟠🇳🇱[🎬🤖📺🎭]_dokng.com_8ad42'
+  network: tcp
+  port: 62145
+  server: 92.5.229.233
+  type: vless
+  uuid: 8fb65472-5957-4f64-ba2d-b5812b2f155a
+- name: '[0.09MB/s][682ms] [zhuhaiuk#006] US - zhuhai.uk 04'
+  type: vless
+  server: pages.dev
+  port: 443
+  uuid: a30a3f37-1ab2-46bd-8c6b-a26d7c775f2a
+  tls: true
+  servername: grc.ccwu.cc
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: grc.ccwu.cc
+- name: '[0.09MB/s][824ms] 🇸🇬 新加坡 | SGP'
+  server: 13.213.249.57
+  port: 52786
+  type: vless
+  uuid: dd28ba19-c082-4472-96d8-a5c03d9cbacb
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: fBqmk4loQ6gWLiRk5NpwoRnAGl55PDr66fWEpkNM6Hs
+    short-id: cb344f105044fc
+  servername: www.nvidia.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[0.09MB/s][881ms] [freeSub#202] D🔴🇱🇹[🤖📺🎭🎪]_dokng.com_759b0'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: W-zf_ncm9sYALF5EqvUsxqTkYGdAw-tQczT2SqwVMGE
+    short-id: ff776ff77be48b88
+  server: 88.119.176.24
+  servername: lit9.helper-internet.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: ae8e0f7d-b661-41ca-b55d-d8c383adb2f8
+  xudp: true
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: update
+  name: '[0.08MB/s][288ms] [freeSub#024] C🟠🇰🇷[🎬📺🎭🎪]_dokng.com_d1a6d'
+  network: grpc
+  port: 10049
+  reality-opts:
+    public-key: wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE
+    short-id: 686c0ef0
+  server: kr4-r.link-t7.com
+  servername: s0.awsstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 690FC783-6CE9-4137-8559-40DBA8EDAD31
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '[0.08MB/s][416ms] [freeSub#051] C🟠🇩🇪[🎬🤖📺🎭]_dokng.com_81ff2'
+  password: kwwU9fwtA1cW+BCUvO0sabEQGskLfLt7B0aWHeJpdYo=
+  port: 59924
+  server: 79.76.100.14
+  type: ss
+  udp: true
+- cipher: aes-256-cfb
+  name: '[0.08MB/s][523ms] [freeSub#088] C🟠🇨🇦[🎬🎪🎞️📦]_dokng.com_8b88'
+  password: amazonskr05
+  port: 443
+  server: 16.54.243.229
+  type: ss
+- name: '[0.08MB/s][535ms] 🇳🇱 荷兰 | NLD 2'
+  server: 141.148.233.24
+  port: 62145
+  type: vless
+  uuid: 8fb65472-5957-4f64-ba2d-b5812b2f155a
+  tls: false
+  network: tcp
+  udp: true
+- name: '[0.07MB/s][554ms] [freeSub#172] D🔴🇯🇵[🎬🤖📺🎭]_dokng.com_4920b'
+  port: 443
+  server: fan.571589.xyz
+  sni: fan.571589.xyz
+  tls: true
+  type: http
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: update
+  name: '[0.07MB/s][912ms] [freeSub#029] C🟠🇰🇷[🎬📺🎭🎪]_dokng.com_25606'
+  network: grpc
+  port: 10047
+  reality-opts:
+    public-key: wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE
+    short-id: 686c0ef0
+  server: kr2-r.link-t7.com
+  servername: s0.awsstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 690FC783-6CE9-4137-8559-40DBA8EDAD31
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '[0.06MB/s][431ms] [freeSub#028] C🟠🇺🇸[🎬🤖📺🎭]_dokng.com_e2d5e'
+  password: IAaq/dxoRe2IQqHLE2jF0+o1l54hnnu5/wf3KBwri/k=
+  port: 50356
+  server: 129.146.127.111
+  type: ss
+- name: '[0.06MB/s][681ms] [zhuhaiuk#018] US - zhuhai.uk 12'
+  type: vless
+  server: bestcf.030101.xyz
+  port: 443
+  uuid: a30a3f37-1ab2-46bd-8c6b-a26d7c775f2a
+  tls: true
+  servername: grc.ccwu.cc
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: grc.ccwu.cc
+- name: '[0.08MB/s][746ms] 🇸🇬 新加坡 | SGP 25'
+  server: 54.151.153.129
+  port: 59180
+  type: vless
+  uuid: 44aedcca-28f8-411d-bed2-9bd6aa491cb5
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: NntGU23khU2ASY2g1XM5_Vl0G39MyoXre5q7vanorDM
+    short-id: 3ced8a51ce74468c
+  servername: www.tesla.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.08MB/s][1670ms] 🇸🇬 新加坡 | SGP 11'
+  server: 47.128.228.95
+  port: 20069
+  type: vless
+  uuid: f7d1b40f-c424-47be-809e-9d4e75a1b993
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: WQqtqcKk5OtpVZ6U5Vw310lp04erERuDIMoqBfpsaB0
+    short-id: f1852e7b73c019fe
+  servername: www.sony.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.07MB/s][893ms] 🇨🇿 捷克 | CZE'
+  server: 141.133.172.160
+  port: 443
+  type: vless
+  uuid: 88f9c3c2-b3dc-44aa-9490-8e9bc8133535
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: R7NfFaabgh-0a2KR0Bfmn3a-O6mDT550OgXUDygDKBs
+    short-id: c603efb3ddaf633d
+  servername: w-mebel.pro
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.07MB/s][1639ms] 🇳🇱 荷兰 | NLD 15'
+  server: 84.235.167.18
+  port: 62145
+  type: vless
+  uuid: 8fb65472-5957-4f64-ba2d-b5812b2f155a
+  tls: false
+  network: tcp
+  udp: true
+- name: '[0.07MB/s][1761ms] 🇸🇬 新加坡 | SGP 16'
+  server: 47.129.168.63
+  port: 18603
+  type: vless
+  uuid: 3bd62f91-36cd-4fb9-8051-73fa853db876
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 64nJBcA6S0_i4HtrvdQo9zr1qa1Ob_s0kJbjaJzdVBc
+    short-id: 80f7b6ff44cb5246
+  servername: www.nvidia.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.06MB/s][721ms] 🇺🇸 美国 | USA 6'
+  server: store.epicgames.com
+  port: 443
+  type: vless
+  uuid: a30a3f37-1ab2-46bd-8c6b-a26d7c775f2a
+  tls: true
+  servername: grc.ccwu.cc
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: grc.ccwu.cc
+- name: '[0.06MB/s][745ms] 🇸🇬 新加坡 | SGP 14'
+  server: 122.248.209.131
+  port: 25436
+  type: vless
+  uuid: d64d6845-5da0-42b7-b81e-8263ca49a9d8
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: pDVraOonSeo3sj5G-Mw969DEc854v0Bpygh1N2xzFT0
+    short-id: cb344f105044fc
+  servername: www.sony.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.06MB/s][1049ms] 🇩🇪 德国 | DEU 2'
+  server: 31.77.202.252
+  port: 20532
+  type: vless
+  uuid: b72fbee7-5ca7-4fb6-9d91-e92d803149dd
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: MQYuCxmU1rN6IvUr7NWirfQB6-TM3KUUJvs-4AssHg4
+    short-id: 3b2921eebc134aa6
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.06MB/s][2273ms] 🇨🇭 瑞士 | CHE 2'
+  server: lv03.tranzit-net.ru
+  port: 443
+  type: vless
+  uuid: 618acefa-2ff1-41b0-a295-f8a08858a897
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: IAdOYYmEMPFAhpVUhqfML58AVtYPdAb71R_HAPf0N0k
+  servername: d.tranzit-net.ru
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '[0.05MB/s][414ms] [freeSub#031] C🟠🇺🇸[🎬🤖📺🎭]_dokng.com_e2c2b'
+  password: wjV2+jrmPW6u2A4raFZnCiHhu8SiqhZr9X2pCw2MKkQ=
+  port: 50356
+  server: 129.146.116.232
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '[0.05MB/s][569ms] [freeSub#044] C🟠🇬🇧[🎬🤖📺🎭]_dokng.com_fd934'
+  password: MLVcvtR/UBSlUEC3IwyukwjvKvvRvw9x6Op6LVBX0GA=
+  port: 61312
+  server: 129.151.82.158
+  type: ss
+- name: '[0.05MB/s][611ms] [freeSub#086] C🟠🇨🇴[🎬🤖📺🎭]_dokng.com_c8bc1'
+  network: tcp
+  port: 62145
+  server: 157.137.235.198
+  type: vless
+  uuid: 8fb65472-5957-4f64-ba2d-b5812b2f155a
+- name: '[0.05MB/s][645ms] 🇺🇸 美国 | USA 3'
+  server: 162.159.198.1
+  port: 8443
+  type: vless
+  uuid: a30a3f37-1ab2-46bd-8c6b-a26d7c775f2a
+  tls: true
+  servername: grc.ccwu.cc
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: grc.ccwu.cc
+- name: '[0.05MB/s][700ms] 🇸🇬 新加坡 | SGP 22'
+  server: 18.136.125.3
+  port: 54618
+  type: vless
+  uuid: 5b314c69-b427-4648-a8aa-6c38bc87fdc7
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: BugMYB6c9k66FOr1dTMnkojMXH5OCYP2wDH2nntWGgk
+    short-id: 93ed34c8eea01f
+  servername: www.amd.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.05MB/s][702ms] [zhuhaiuk#004] US - zhuhai.uk 03'
+  type: vless
+  server: cloudflare-ech.com
+  port: 443
+  uuid: a30a3f37-1ab2-46bd-8c6b-a26d7c775f2a
+  tls: true
+  servername: grc.ccwu.cc
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: grc.ccwu.cc
+- name: '[0.05MB/s][1033ms] 🇸🇬 新加坡 | SGP 9'
+  server: 47.131.13.46
+  port: 16176
+  type: vless
+  uuid: c5eb33ed-5539-4ebf-8081-298bb1405338
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: cklGfvlBZ03p1YrtI66nnL7C2zK6gBieuoCw42W-WEA
+    short-id: af1c2e33b0c7dad7
+  servername: www.tesla.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.05MB/s][1496ms] 🇩🇪 德国 | DEU 5'
+  server: 31.77.202.252
+  port: 443
+  type: vless
+  uuid: b72fbee7-5ca7-4fb6-9d91-e92d803149dd
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: MQYuCxmU1rN6IvUr7NWirfQB6-TM3KUUJvs-4AssHg4
+    short-id: 3b2921eebc134aa6
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.05MB/s][1538ms] 🇺🇸 美国 | USA 21'
+  server: 162.159.197.1
+  port: 443
+  type: vless
+  uuid: a30a3f37-1ab2-46bd-8c6b-a26d7c775f2a
+  tls: true
+  servername: grc.ccwu.cc
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: grc.ccwu.cc
+  udp: true
+- name: '[0.05MB/s][1714ms] 🇸🇬 新加坡 | SGP 8'
+  server: onetrust.com
+  port: 443
+  type: vless
+  uuid: a30a3f37-1ab2-46bd-8c6b-a26d7c775f2a
+  tls: true
+  servername: grc.ccwu.cc
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: grc.ccwu.cc
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '[0.04MB/s][417ms] [freeSub#046] C🟠🇺🇸[🎬🤖📺🎭]_dokng.com_d99fa'
+  password: 5zQYEH/taJ/IGKB9jxn8ljEFZ2TB3vemTfYsGN4jCmY=
+  port: 50356
+  server: 129.146.79.168
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '[0.04MB/s][419ms] [freeSub#034] C🟠🇩🇪[🎬🤖📺🎭]_dokng.com_6779f'
+  password: 0x6PTrJCGMD7Pz0EQnpRsIKEJ3Cy55hPKAAgJiA58ic=
+  port: 59924
+  server: 158.180.50.45
+  type: ss
+- name: '[0.04MB/s][627ms] 🇺🇸 美国 | USA 16'
+  server: cloudflare.net
+  port: 443
+  type: vless
+  uuid: a30a3f37-1ab2-46bd-8c6b-a26d7c775f2a
+  tls: true
+  servername: grc.ccwu.cc
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: grc.ccwu.cc
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: movie
+  name: '[0.04MB/s][903ms] [freeSub#067] A🟢🇺🇸[🎬📺🎭🎪]_dokng.com_4dcf9'
+  network: grpc
+  port: 10242
+  reality-opts:
+    public-key: wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE
+    short-id: 686c0ef0
+  server: us5-r.link-t7.com
+  servername: s0.awsstatic.com
+  tls: true
+  type: vless
+  uuid: 690FC783-6CE9-4137-8559-40DBA8EDAD31
+- name: '[0.04MB/s][934ms] 🇳🇱 荷兰 | NLD 13'
+  server: 50.7.240.210
+  port: 443
+  type: vless
+  uuid: ec537bff-dc14-495c-b65f-65393ad7ee75
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: OYvSeQqu0XhV12blOVAR2Cn_3m6HI95raTdlqnVobjk
+    short-id: 360de9e1
+  servername: www.samsung.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.04MB/s][1153ms] 🇺🇸 美国 | USA 13'
+  server: www.shopify.com
+  port: 443
+  type: vless
+  uuid: a30a3f37-1ab2-46bd-8c6b-a26d7c775f2a
+  tls: true
+  servername: grc.ccwu.cc
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: grc.ccwu.cc
+- name: '[0.04MB/s][1773ms] 🇸🇬 新加坡 | SGP 13'
+  server: 46.137.202.178
+  port: 12512
+  type: vless
+  uuid: 2a6c617d-98e4-49c3-95ab-76f02fcf0150
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: sO0RBMr_l8TLtZaYBX8n3NdI9AtaugUqJpCR1szNsyA
+    short-id: e692a8250d2e2fd0
+  servername: www.intel.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: update
+  name: '[0.03MB/s][505ms] [freeSub#030] C🟠🇰🇷[📺🎭🎪✨]_dokng.com_b7111'
+  network: grpc
+  port: 10050
+  reality-opts:
+    public-key: wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE
+    short-id: 686c0ef0
+  server: kr5-r.link-t7.com
+  servername: s0.awsstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 690FC783-6CE9-4137-8559-40DBA8EDAD31
+- name: '[0.03MB/s][606ms] [freeSub#047] D🔴🇺🇸[🎬🤖📺🎪]_dokng.com_a88e9'
+  password: gs4BXwT6SW
+  port: 10988
+  server: 154.26.192.123
+  tls: false
+  type: http
+  username: fQ67Dpe5dU
+- name: '[0.03MB/s][780ms] [freeSub#183] A🟢🇷🇸[🎬🤖📺🎭]_dokng.com_602a1'
+  port: 6669
+  server: 178.217.8.113
+  type: http
+- name: '[0.03MB/s][785ms] [freeSub#213] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_042c0'
+  port: 16062
+  server: 104.218.199.86
+  type: http
+- name: '[0.03MB/s][790ms] [freeSub#459] D🔴🇺🇸_dokng.com_b39986dc'
+  password: null
+  port: 16062
+  server: 104.218.199.199
+  type: http
+  username: null
+- name: '[0.03MB/s][1654ms] 🇸🇬 新加坡 | SGP 4'
+  server: 47.131.32.199
+  port: 35470
+  type: vless
+  uuid: 91db3abd-bb9a-4c40-9ef9-90fb62b96332
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: LNuzvyQfOTdD2StNL3FHj5qH3r2nHaKH-ziDUhPJ81I
+    short-id: 23f6fc19bec35b76
+  servername: www.tesla.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.02MB/s][628ms] 🇨🇴 哥伦比亚 | COL 2'
+  server: 157.137.222.68
+  port: 62145
+  type: vless
+  uuid: 8fb65472-5957-4f64-ba2d-b5812b2f155a
+  tls: false
+  network: tcp
+- name: '[0.02MB/s][740ms] 🇸🇬 新加坡 | SGP 20'
+  server: 18.143.103.4
+  port: 33709
+  type: vless
+  uuid: 3e43ab01-5397-483c-a2c2-c97a6a0e5d62
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: GftgnXZMV9LhYn39z4aysGi7QtYCbyqIwqIilpbFCTM
+    short-id: 82b2b5c9010b87
+  servername: www.amd.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.02MB/s][760ms] [freeSub#048] A🟢🇨🇭[🎬🤖📺🎭]_dokng.com_ad565'
+  password: null
+  port: 7272
+  server: 212.65.190.199
+  type: http
+  username: null
+- name: '[0.02MB/s][799ms] [freeSub#137] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_ab091'
+  password: ''
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: '[0.02MB/s][819ms] [freeSub#148] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_c4137'
+  password: None
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
+- name: '[0.02MB/s][826ms] [freeSub#097] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_0f8d1'
+  password: None
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
+- name: '[0.02MB/s][836ms] [freeSub#071] C🟠🇱🇻[🎬🤖📺🎭]_dokng.com_1e473'
+  password: null
+  port: 3056
+  server: 195.123.212.87
+  type: http
+  username: null
+- name: '[0.02MB/s][844ms] [freeSub#167] A🟢🇺🇸[🎬🤖📺🎭]_dokng.com_0510e'
+  port: 3210
+  server: 192.198.84.6
+  type: http
+- name: '[0.02MB/s][862ms] [freeSub#058] A🟢🇨🇿[🤖📺🎭🎪]_dokng.com_6bcc9'
+  port: 2306
+  server: 109.164.102.81
+  type: http
+- name: '[0.02MB/s][1988ms] 🇸🇬 新加坡 | SGP 2'
+  server: 13.212.45.128
+  port: 12322
+  type: vless
+  uuid: a2d84cff-5a0f-4559-b793-355d363a4738
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: AG7GDrwsSNOf3mXfGVRSKBwszQFJ_QDxqQPHlyN-HAw
+    short-id: 5b89483cf98148
+  servername: www.nvidia.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[0.01MB/s][440ms] [freeSub#211] C🟠🇰🇷[🎬🤖📺🎭]_dokng.com_f4539'
+  network: tcp
+  port: 25636
+  reality-opts:
+    public-key: 3q6CuhLN7vMBISVK5PGjjlGKrRlub5VerIonNSL4c1o
+    short-id: f34d0b76b7af0199
+  server: kghgalybqwqqnqnbdb.jiedddym.com
+  servername: www.apple.com
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 0234cdd9-35ee-40a5-b698-9820f09a04f5
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  http-opts:
+    headers: {}
+    path:
+    - /
+  name: '[0.01MB/s][521ms] [freeSub#440] D🔴🇸🇬[🎬📺🎭🎪]_dokng.com_c46c9'
+  network: tcp
+  port: 15006
+  reality-opts:
+    public-key: g9KZONtwSL8mL772rps2nXVAuQpsgHY33K_pHpI89Rg
+    short-id: 029a6cc4
+  server: nian.001.url111.kcloud02.top
+  servername: www.adobe.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 399c4c9b-27e1-37f1-9dce-22ccc2727a86
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[0.01MB/s][670ms] [freeSub#068] A🟢🇭🇰[🎬📺🎭🎪]_dokng.com_4ef0e'
+  network: tcp
+  port: 36862
+  reality-opts:
+    public-key: FAQExDhWlkY2S2aug1j1w9wSUduf0EPIELcF2sQ6cAo
+    short-id: 015b86bf36cc72
+  server: yydshqabgwaqqnhkt.cfooov.xyz
+  servername: www.apple.com
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 0234cdd9-35ee-40a5-b698-9820f09a04f5
+- name: '[0.01MB/s][682ms] [freeSub#090] C🟠🇩🇪[🎬🤖📺🎭]_dokng.com_f0123'
+  port: 11000
+  server: 116.202.172.187
+  type: http
+- name: '[0.01MB/s][708ms] 🇸🇬 新加坡 | SGP 18'
+  server: 54.169.200.246
+  port: 41688
+  type: vless
+  uuid: 49c0aac1-5e05-4f04-b624-248fc59e03c4
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: srwIElIGTPs0kshpN1vvPsn4wixV_pLd56y_v9m0sTk
+    short-id: 7f342137c20387
+  servername: www.intel.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[0.01MB/s][718ms] [free18#015] 🇺🇸_美国_29'
+  type: vmess
+  server: 192.227.247.27
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: 192.227.247.27
+  udp: true
+- name: '[0.01MB/s][726ms] [freeSub#393] D🔴🇭🇰[🎬📺🎭🎪]_dokng.com_d85a9'
+  password: null
+  port: 443
+  server: fan.240104.xyz
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
+- name: '[0.01MB/s][777ms] [freeSub#250] C🟠🇺🇸[🎬🤖📺🎭]_dokng.com_a8e6d'
+  port: 3193
+  server: 160.153.172.106
+  type: http
+- name: '[0.01MB/s][778ms] [freeSub#134] A🟢🇺🇸[🎬🤖📺🎭]_dokng.com_a108a'
+  port: 8056
+  server: 24.153.226.234
+  type: http
+- name: '[0.01MB/s][782ms] [freeSub#163] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_3a778'
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[0.01MB/s][787ms] [freeSub#184] A🟢🇲🇽[🎬🤖📺🎭]_dokng.com_65403'
+  port: 80
+  server: 187.134.71.216
+  type: http
+- name: '[0.01MB/s][790ms] [freeSub#114] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_0cd2d'
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[0.01MB/s][794ms] [freeSub#164] B🟡🇺🇸[🎬🤖📺🎭]_dokng.com_6d82d'
+  password: null
+  port: 5252
+  server: 148.100.84.192
+  type: http
+  username: null
+- name: '[0.01MB/s][803ms] [freeSub#191] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_bea28'
+  password: ''
+  port: 9002
+  server: 138.199.35.207
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: '[0.01MB/s][808ms] [freeSub#227] A🟢🇲🇽[🎬🤖📺🎭]_dokng.com_b2a20'
+  port: 10101
+  server: 187.188.171.231
+  type: http
+- name: '[0.01MB/s][814ms] [freeSub#173] D🔴🇺🇸[🎬📺🎭🎪]_dokng.com_bf297'
+  password: null
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
+- name: '[0.01MB/s][818ms] [freeSub#040] A🟢🇷🇺[📺🎪✨🎞️]_dokng.com_a2f8'
+  port: 8120
+  server: 46.148.234.53
+  type: http
+- name: 阿根廷-01
+  type: http
+  server: 38.165.230.130
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQg3LCF1qhu6Wlyz9vVmEnaxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 澳大利亚-01
+  type: http
+  server: 144.48.39.114
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuS1G1qsrrb4og5SeG1gEUfVoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 奥地利-01
+  type: http
+  server: 94.198.41.218
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRsqc0Mo_Hcx2bvMysvFlZToXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 澳大利亚-02
+  type: http
+  server: 144.48.38.146
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTndIST3ixiUhKVydP3WZWNxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 澳大利亚-03
+  type: http
+  server: 103.108.229.143
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRwRWClB5wBlMj1VhpHO3IHxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 奥地利-02
+  type: http
+  server: 94.198.41.242
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRvLRAIodcx6JNl-8JsTswLoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 奥地利-03
+  type: http
+  server: 130.195.222.54
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQ6JuVZv9i5En32UwS98xryoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 阿根廷-02
+  type: http
+  server: 190.103.177.162
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuR0forTv1x5Qil7vehykM18xsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 阿联酋-01
+  type: http
+  server: 146.70.241.122
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRpW-89hF3ugKknGtJEzsYCoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 澳大利亚-04
+  type: http
+  server: 103.108.229.191
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTFDadWY6ibyjAVC5S6mSyIxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 阿根廷-03
+  type: http
+  server: 38.165.230.218
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTn5GLzgAEmWptYKK2ULloxoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 阿根廷-04
+  type: http
+  server: 38.165.230.194
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRgHGPR7ZTmSWYUKObOxut_oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 澳大利亚-05
+  type: http
+  server: 144.48.37.141
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSzRGFsHB3VbyaQvoYVmQ0_xsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 澳大利亚-06
+  type: http
+  server: 144.48.38.138
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSGORmHVdw0rO_Dez1xRAvoxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 阿根廷-05
+  type: http
+  server: 38.165.230.210
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQ7V4cofDkQeLZXqXIHz0hwoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 阿根廷-06
+  type: http
+  server: 190.103.176.11
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRBDiRO8GvpxjEB3VQCPdsSxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 阿联酋-02
+  type: http
+  server: 5.42.206.146
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuT_Mvvcc2xZGdDEl006dWLuoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 阿根廷-07
+  type: http
+  server: 38.165.230.2
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQInGgyR_ralxbVZcUqtiquxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 阿根廷-08
+  type: http
+  server: 190.103.176.17
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRyFZWsDV6F782NuwVuuI7zxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 澳大利亚-07
+  type: http
+  server: 103.108.229.219
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQvhGasYij97-D6jrTySAquxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 澳大利亚-08
+  type: http
+  server: 103.192.80.49
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSzEp_-PHsnPsznSmB0LMraxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 澳大利亚-09
+  type: http
+  server: 144.48.38.35
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRoadFBRpX0V9ufbyX4MKwloXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 澳大利亚-10
+  type: http
+  server: 45.248.77.67
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRx2zOVN1brA2_OnFY90gTzoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 保加利亚-01
+  type: http
+  server: 37.120.152.186
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQztQUHaqUhWoKTrIsH19O8oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 澳大利亚-11
+  type: http
+  server: 139.99.148.8
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQExE9u2Cne2SfCYa6SqoymoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 比利时-01
+  type: http
+  server: 37.120.236.26
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTKpBIFlhcCebhYMA_Q2GcxoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 保加利亚-02
+  type: http
+  server: 185.216.32.26
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTRyZsrHTKu25Q8r5Ti3NSFoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 巴西-01
+  type: http
+  server: 38.165.232.2
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRbeuqMmNbAXoEHeCWNRvV_xsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 巴西-02
+  type: http
+  server: 38.165.232.9
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQsNCzjxM6dXMzsegOiS7WKxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 玻利维亚-01
+  type: http
+  server: 190.186.42.50
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTVo0nzAdmp-KI5ztpJUn7goXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 比利时-02
+  type: http
+  server: 45.128.133.202
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTvfbdddIjZGWOoer2COhVRoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 比利时-03
+  type: http
+  server: 89.249.73.26
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuROu8etu4OKXiuyTdJChF9doXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 巴西-03
+  type: http
+  server: 38.165.232.27
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTE6BMUA1Ih-E4VSwXAM28bxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 巴西-04
+  type: http
+  server: 38.165.232.21
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSVcyEuRgVOvIAyNPZiWlV3xsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 白俄罗斯-01
+  type: http
+  server: 95.128.71.104
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQStdUBuXax9xWcAUveui0yoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 加拿大-01
+  type: http
+  server: 198.57.27.37
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTVyDKAgEvylIoM0k5kDlrHoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 澳大利亚-12
+  type: http
+  server: 144.48.37.111
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQNaI7aWy2joh1ojaDmOtoioXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 加拿大-02
+  type: http
+  server: 148.113.228.93
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSK8TedNC7orzXIP1GA_JtExsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 比利时-04
+  type: http
+  server: 146.70.176.222
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQATaolgEMAItnHRvDT_UZ_oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 澳大利亚-13
+  type: http
+  server: 45.125.247.13
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuS1rdeskODyX6vbbox_LvH_oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 加拿大-03
+  type: http
+  server: 173.209.51.250
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRtHm1CHGeXMNJCJsPq7dnDoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 加拿大-04
+  type: http
+  server: 148.113.221.186
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTr1yhxfyalUMdz5ToHwe4vxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 加拿大-05
+  type: http
+  server: 104.245.146.82
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRogM7o_GNPmrPSX-0m_TwOoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 保加利亚-03
+  type: http
+  server: 193.107.70.113
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRNj-MsO87SaVgjVQ9q9nPeoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 加拿大-06
+  type: http
+  server: 135.84.180.228
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRJgM1-WC38CTh51IYy2Q-joXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 加拿大-07
+  type: http
+  server: 173.209.49.50
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQoxzLwPaSCx83Xsou8yhv-oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 瑞士-01
+  type: http
+  server: 208.69.78.7
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQUuqobvJPPahiqGpKfRBHgoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 瑞士-02
+  type: http
+  server: 179.43.152.90
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRVcJzFI0h0UNI6l9-ckJU1oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 瑞士-03
+  type: http
+  server: 66.163.116.199
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTjGJU8CWDFLvEC-etglQ3aoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: Côte d'Ivoire-01
+  type: http
+  server: 102.220.17.118
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRRN8GKalK2H4T5rN4Sy3ynoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 智利-01
+  type: http
+  server: 190.120.230.21
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQd7VmuYKDyKAYCFnohZmiooXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 巴西-05
+  type: http
+  server: 108.181.68.187
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRbhQPOEFO1h_usuVHXuFjvoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 智利-02
+  type: http
+  server: 200.63.100.12
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTDKResg7mNP-UGxFuDpaVDoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 智利-03
+  type: http
+  server: 45.250.252.51
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRROk17kRr8ORmuGdzxwRdgoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 加拿大-08
+  type: http
+  server: 67.43.236.226
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRA24J6aea7qgfzMwkn_39Dxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 哥伦比亚-01
+  type: http
+  server: 103.219.169.75
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTvMhvVoMkM1jQkvPHCiRSGoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 哥伦比亚-02
+  type: http
+  server: 138.121.203.146
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuT-VB5bC_Png6xJXHSRBs1NoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 智利-04
+  type: http
+  server: 190.120.230.17
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQWGS_UROEJyPUXZ8DDGYzvoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 哥斯达黎加-01
+  type: http
+  server: 138.59.135.94
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuS8rwXKn1Ie4RrwGpyfW-IRoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 塞浦路斯-01
+  type: http
+  server: 185.191.206.100
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQyVp8vNGE6IjKSnTMf88k8oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 加拿大-09
+  type: http
+  server: 173.209.48.162
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQo1Dc-OCIB45cPdQ-44_OmoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 瑞士-04
+  type: http
+  server: 146.70.135.14
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTvCQGVmkkon7xF8SSY3qKkoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 塞浦路斯-02
+  type: http
+  server: 157.97.132.199
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSMB-1xgm7AcPd7QdSEMVneoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 德国-01
+  type: http
+  server: 89.163.214.214
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQhPbAsqe1BmbYRi-f6rptsxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 德国-02
+  type: http
+  server: 170.101.109.135
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQG7o4hVO40ZwPpOdYR4S_woXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 德国-03
+  type: http
+  server: 23.160.72.45
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSIIYxDzk54_Ny-V9LU-_D1xsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 德国-04
+  type: http
+  server: 23.160.72.205
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQznb4OyaBcLLLRjhqpmOUkxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 德国-05
+  type: http
+  server: 23.160.72.218
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRqfmgCFF40pRQaBVy1mwCRxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 中国-01
+  type: http
+  server: 43.252.167.94
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQEgn4vStsI_chiVZIw2whboXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 德国-06
+  type: http
+  server: 193.108.116.217
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQCBhRDnz_JEPwwNO4zk_C3xsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 德国-07
+  type: http
+  server: 85.114.138.26
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuThEyANUU-_xRMMehhr5m7jxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 中国-02
+  type: http
+  server: 43.252.167.96
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRiTeTqjUa3ZIVSVawt8oCqoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 德国-08
+  type: http
+  server: 170.101.111.172
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQWUbHYMHlDqFA-eAQet3SZxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 德国-09
+  type: http
+  server: 213.202.254.246
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQpDMCc_dvbe-isVxhsRG53oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 捷克-01
+  type: http
+  server: 217.138.220.50
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuT6ysOJ7JU7H6nFP4U9_nULoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 哥斯达黎加-02
+  type: http
+  server: 200.122.181.11
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuREMXmNYHc9EgSfWiuEk07MoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 捷克-02
+  type: http
+  server: 217.138.220.94
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSPDatDf3WYeD8jI-pKZ63moXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 丹麦-01
+  type: http
+  server: 89.45.7.250
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQhrIL1C4A_TxcvZ6xwoFaWoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 捷克-03
+  type: http
+  server: 217.138.220.226
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQa7wDaXF5o3HU4QM5gDmZeoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 德国-10
+  type: http
+  server: 170.101.109.81
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQJJTjIFgb6ZRPr6gwSEijyoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 德国-11
+  type: http
+  server: 193.108.116.252
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTCYN8um2WtTInNIdLGB4Fyxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 德国-12
+  type: http
+  server: 136.176.66.27
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRQXx_1D_uqKnmX-z2jOlnqxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 厄瓜多尔-01
+  type: http
+  server: 38.165.231.22
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRPKzhE6Hz7Sa9XIHy8A72VoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 爱沙尼亚-01
+  type: http
+  server: 95.153.32.34
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuT_1pfJgW60qZ-rZ2jj_Xn_oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 爱沙尼亚-02
+  type: http
+  server: 46.22.223.178
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuT4Uxc0_RP2N1XynMVHCJLYoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 埃及-01
+  type: http
+  server: 188.214.122.18
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuT_h2tYNwoEGYNCpL33B4QDoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 丹麦-02
+  type: http
+  server: 82.103.131.250
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSVzduGF47JzkVzCaxdTyLxoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 丹麦-03
+  type: http
+  server: 146.70.42.202
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTYOsNYLr7iQ15kW2qS9c-ooXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 西班牙-01
+  type: http
+  server: 167.17.71.36
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuR9Q8jn5Cr06NsA-EFp6x9vxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 西班牙-02
+  type: http
+  server: 108.181.121.42
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQ0m1RT9-x8UvEvyH8nLp5moXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 西班牙-03
+  type: http
+  server: 140.174.184.53
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuS2opRILnfeqvSAWhWed9_LoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 西班牙-04
+  type: http
+  server: 66.163.118.37
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSxB4Ye-kKGJFJJIn_1BJElxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 芬兰-01
+  type: http
+  server: 83.143.242.74
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQSQ5detj4rzfYy1BdUJzC5oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 法国-01
+  type: http
+  server: 216.106.189.22
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRe5Vw_7wKVsYo7Q_QWm-KYoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 法国-02
+  type: http
+  server: 139.64.167.210
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRxw0mWoCYDL9j-X66V8NUgxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 法国-03
+  type: http
+  server: 172.99.189.201
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTQZ5cgFq3jGbIW_zLG8teDoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 芬兰-02
+  type: http
+  server: 194.34.134.21
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRmlw1OslZPonWlb7XIlE-6oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 丹麦-04
+  type: http
+  server: 193.36.116.234
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuS-4nL_VW6gFataQSH4mADeoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 阿尔及利亚-01
+  type: http
+  server: 187.78.233.2
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuROLxqsyWYUrK9dvbu58ikboXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 法国-04
+  type: http
+  server: 167.17.64.46
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSHAqSy9kaWPkdufjVviRDtoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 爱沙尼亚-03
+  type: http
+  server: 95.153.31.102
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQWAjLmsk-rHMMnMQoH_1fToXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 英国-01
+  type: http
+  server: 185.145.201.31
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSjpc3DZiaCvxMqIXHbGBOxxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 英国-02
+  type: http
+  server: 51.89.153.211
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSYyBW8Pcf-sy3WD6keAPmFxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 英国-03
+  type: http
+  server: 38.114.120.157
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSKVAzEOt1fx0agzZfgb37Fxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 英国-04
+  type: http
+  server: 78.129.229.29
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSPRgalt-G8BzmFQ31MuFb0xsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 英国-05
+  type: http
+  server: 185.245.80.156
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTmakFVNyxRSF4vjqxxD4_GoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 埃及-02
+  type: http
+  server: 188.214.122.162
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQH4Gow8gVhSinXt3kvf4YGoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 西班牙-05
+  type: http
+  server: 188.164.196.6
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQ45eDEyGy0Qr-AM4BilRcSoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 英国-06
+  type: http
+  server: 57.129.148.71
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRb5HsiTHkx4b6NBZ33fzfQxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 英国-07
+  type: http
+  server: 57.129.148.9
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQ-Bro8yNI2byLNHQJwUCzPxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 英国-08
+  type: http
+  server: 5.180.211.94
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTUfp8JQUppe_bivyUYhcbgoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 英国-09
+  type: http
+  server: 185.174.110.2
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSwdbZj3CevrcKqdJYc3lraoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 英国-10
+  type: http
+  server: 145.239.6.2
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQvq8BEqpyXG5ARjNkStGHloXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 英国-11
+  type: http
+  server: 185.164.139.44
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTnZ22JCaU9Bj0g6pGQ3_VGxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 英国-12
+  type: http
+  server: 88.150.230.5
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSEl06CXGKk40VVTcCP1fs2oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 英国-13
+  type: http
+  server: 172.99.190.215
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSVjtmNcE9_Iw--ctOtcxucoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 格鲁吉亚-01
+  type: http
+  server: 188.93.91.2
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTLPtOxJs7TqZ_eMupp82GLoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 加纳-01
+  type: http
+  server: 169.255.56.147
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQf-eZ6yMw14xjnjE4fs7pxoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 格鲁吉亚-02
+  type: http
+  server: 188.93.90.66
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuT6Jg9D0HDJoHrllDZFU8GcoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 希腊-01
+  type: http
+  server: 93.174.121.75
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSLcOaZRLZVzLZmSDEqXbK7oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 希腊-02
+  type: http
+  server: 217.11.162.254
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQnzk8TqhRCouvezclg7ZezoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 希腊-03
+  type: http
+  server: 95.129.46.102
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRKMxRifS9GYg0grPnufrypoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 希腊-04
+  type: http
+  server: 93.174.121.131
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTPrJVUYe6DaOQEUgAWZZv2oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 危地马拉-01
+  type: http
+  server: 170.80.111.119
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRYVqJclUOqopLSAlHCfqhhoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 英国-14
+  type: http
+  server: 216.106.188.185
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTvtyVkv_14jmTJutwgM-mLxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 香港-01
+  type: http
+  server: 169.150.222.197
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQEm-YEYzzD8R4a4lphU4V8oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 克罗地亚-01
+  type: http
+  server: 178.218.162.117
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSVVbLdebd8VdwvXevAn8IwoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 英国-15
+  type: http
+  server: 172.99.190.183
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTXq3Eb5LKOdrZE_nU9BNoWoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 匈牙利-01
+  type: http
+  server: 185.252.223.226
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRZb93LVGsAMRwxMFD7qWrToXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 克罗地亚-02
+  type: http
+  server: 178.218.162.114
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSsqFvnUX_tJWdaLAysgflqoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 香港-02
+  type: http
+  server: 61.4.121.186
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTq_bxS8nx--mP7OBmn4UAFoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 英国-16
+  type: http
+  server: 139.28.176.106
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuS9OCQHjkbEEbMbmSRZo-tBoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 印度尼西亚-01
+  type: http
+  server: 45.64.98.114
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQfqqG_g0VXqIy-XRgiJ44voXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 匈牙利-02
+  type: http
+  server: 185.252.223.210
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTV24_qPkLUs9l74_oQVaNKoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 印度尼西亚-02
+  type: http
+  server: 202.162.204.214
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQerEKN2CJ7pr0sD1-eeLeCoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 爱尔兰-01
+  type: http
+  server: 185.252.222.170
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTXq9Zh-_xmj2f2PxHwoH7-oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 印度尼西亚-03
+  type: http
+  server: 202.162.204.223
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTa3gtymEtX-vvMYtsNsJOtoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 爱尔兰-02
+  type: http
+  server: 188.241.178.86
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQtg7ol6BYwZMWHuk9Ln8IdoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 希腊-05
+  type: http
+  server: 95.129.46.100
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTzpZKAvySZ6nN5EFWnKSNzoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 以色列-01
+  type: http
+  server: 182.54.236.194
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRWgKGiLOA4L2vWfT4C08nfoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 意大利-01
+  type: http
+  server: 91.193.5.182
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSpo2rM5-_JUNvI3DGDi-dcoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 匈牙利-03
+  type: http
+  server: 185.104.187.130
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQZHvGGV4ENdgI3nvVt3C3KoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 冰岛-01
+  type: http
+  server: 37.235.49.61
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQ3TdXX6NSZi5JFY6lz61K-oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 印度-01
+  type: http
+  server: 62.72.41.182
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSlKAEC1oW_E41ldXfE59OtoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 以色列-02
+  type: http
+  server: 182.54.236.193
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSKiw9OSlP_M824HhvDy1OAoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 意大利-02
+  type: http
+  server: 216.106.191.184
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRRBWZhFh4qx2WFAzhU-u84oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 意大利-03
+  type: http
+  server: 66.163.119.139
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQN4x_v2urJUYqsmrXY_OYHoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 约旦-01
+  type: http
+  server: 82.212.103.6
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRn--u-Q8dUv3SquEG-ezBFoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 意大利-04
+  type: http
+  server: 185.213.21.111
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQnUqt-hFPirHErm9gMkGhFoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 约旦-02
+  type: http
+  server: 82.212.77.242
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRw-ET8r9eIckBgeWKUfm-VoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 日本-01
+  type: http
+  server: 103.108.230.52
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTBWw2cU3ZQzFbrPZEdJ1DFoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 日本-02
+  type: http
+  server: 103.108.230.50
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTJS1YHSq4a3IWFpdUa3RC4oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 日本-03
+  type: http
+  server: 180.149.230.197
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTH9niCIb309WjkaIAKxZMcxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 日本-04
+  type: http
+  server: 135.136.55.194
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuT-XC3ncf2kA3TvjmtUjNgRxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 日本-05
+  type: http
+  server: 103.108.230.31
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTVIZkspiCUiIql0b7CFdo1oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 日本-06
+  type: http
+  server: 180.149.230.169
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRxkVnyU9RxML9d03Qnv83OoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 日本-07
+  type: http
+  server: 103.108.230.51
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTOS5Vuw23JRMyh00d7nm5ZoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 印度-02
+  type: http
+  server: 62.72.41.185
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSA13dbZ3zDAFEqq4KsTccvxsnp5o63PElOVpFduiCmYA==
+  password: '1'
+  tls: false
+- name: 肯尼亚-01
+  type: http
+  server: 102.68.86.97
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTFFnpdhxQvT9BWX23jktZwoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 日本-08
+  type: http
+  server: 180.149.230.241
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTwugwJ9GfzzXr6-28q9WgXoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 吉尔吉斯斯坦-01
+  type: http
+  server: 91.213.233.111
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuREcTi-9pXx1kp--HSDz9rcoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 吉尔吉斯斯坦-02
+  type: http
+  server: 91.213.233.176
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRAnZFJlmAeH6DzWybEgH_JoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 韩国-01
+  type: http
+  server: 61.255.174.11
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRNqfkgWQ7mxL1P77d3sbgnoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 韩国-02
+  type: http
+  server: 108.181.50.35
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTGrVm3RNoIT-iR5Ey8yUTmoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 韩国-03
+  type: http
+  server: 79.110.55.34
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQ4b8YjO6J8HD-BBUvO_DbcoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 科威特-01
+  type: http
+  server: 38.54.124.170
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTeuTmNc4OTDDQ3Gumws0zooXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 哈萨克斯坦-01
+  type: http
+  server: 46.8.79.140
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQlLzuYN6Y3u3kHRAqe7elNoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 斯里兰卡-01
+  type: http
+  server: 146.70.229.138
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTD7alAt5mI3wzI6JINcHVioXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 立陶宛-01
+  type: http
+  server: 85.206.168.52
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRiXDLt5S9v9cNY4k9ExO6eoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 立陶宛-02
+  type: http
+  server: 85.206.170.244
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQWePot1a1S6-gvro0AzytLoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 卢森堡-01
+  type: http
+  server: 23.109.136.54
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRUybizL7FbeE963FUAiVUboXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 卢森堡-02
+  type: http
+  server: 23.109.136.82
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRAXb1zR7Xmke0gKMjvDUYioXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 卢森堡-03
+  type: http
+  server: 23.109.137.14
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuR3IWoKcI6SbeVBGMLObwhjoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 卢森堡-04
+  type: http
+  server: 23.109.136.146
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSa5s2wXzMSGF6lc_Fm2qJ4oXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 拉脱维亚-01
+  type: http
+  server: 84.38.134.139
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQb_zqbkeYk883WN2lZSwoWoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 卢森堡-05
+  type: http
+  server: 23.109.136.58
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuQtcrIpKo5kmUP-cKRw5cTsoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 拉脱维亚-02
+  type: http
+  server: 109.248.149.173
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuTzqWlgubCdrKgaWV-4_-rOoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 摩洛哥-01
+  type: http
+  server: 154.70.207.190
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuSWV3HP6Q7t1pMjArmH4VxloXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 摩洛哥-02
+  type: http
+  server: 154.70.207.146
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuS8Om-0aEecgXvhH46GjgmdoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+- name: 蒙古-01
+  type: http
+  server: 43.231.114.178
+  port: 8081
+  username: afY491o7YfK00koaXQD9kZQ5hA7PQ6MQKblsFH0KGuRH3ouI1XluKesLNABermueoXw609MC0WdYefYZbCn32A==
+  password: '1'
+  tls: false
+proxy-groups:
+- name: 🚀 节点选择
+  type: select
+  proxies:
+  - ♻️ 自动测速
+  - '[0.5MB/s][722ms] [freeSub#389] D🔴🇫🇷[🎬🤖📺🎭]_dokng.com_5f7d8'
+  - '[0.38MB/s][1091ms] 🇳🇱 荷兰 | NLD 5'
+  - '[0.36MB/s][827ms] 🇭🇰 香港 | HKG 2'
+  - '[0.34MB/s][750ms] 🇳🇱 荷兰 | NLD 8'
+  - '[0.33MB/s][967ms] 🇱🇹 立陶宛 | LTU'
+  - '[0.31MB/s][1796ms] 🇳🇱 荷兰 | NLD 9'
+  - '[0.3MB/s][587ms] [freeSub#042] C🟠🇺🇸[🎬🤖📺🎭]_dokng.com_e3d9a'
+  - '[0.28MB/s][298ms] [freeSub#326] A🟢🇨🇿[🎬🤖📺🎭]_dokng.com_0a410'
+  - '[0.27MB/s][820ms] [freeSub#428] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_c757a'
+  - '[0.26MB/s][590ms] 🇺🇸 美国 | USA 5'
+  - '[0.24MB/s][497ms] [freeSub#025] C🟠🇩🇪[🎬🤖📺🎭]_dokng.com_6057b'
+  - '[0.23MB/s][1998ms] 🇺🇸 美国 | USA 23'
+  - '[0.21MB/s][1448ms] 🇩🇪 德国 | DEU'
+  - '[0.2MB/s][559ms] 🇳🇱 荷兰 | NLD 6'
+  - '[0.2MB/s][624ms] 🇯🇵 日本 | JPN'
+  - '[0.17MB/s][531ms] [freeSub#083] C🟠🇬🇧[🎬🤖📺🎭]_dokng.com_6c311'
+  - '[0.14MB/s][434ms] [freeSub#037] C🟠🇩🇪[🎬🤖📺🎭]_dokng.com_19eaa'
+  - '[0.14MB/s][645ms] 🇯🇵 日本 | JPN 6'
+  - '[0.14MB/s][873ms] 🇺🇸 美国 | USA 22'
+  - '[0.13MB/s][762ms] 🇸🇬 新加坡 | SGP 21'
+  - '[0.13MB/s][772ms] 🇭🇰 香港 | HKG 3'
+  - '[0.12MB/s][808ms] [freeSub#132] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_6e941'
+  - '[0.11MB/s][516ms] [freeSub#050] C🟠🇬🇧[🎬🤖📺🎭]_dokng.com_46d20'
+  - '[0.1MB/s][490ms] [freeSub#016] C🟠🇬🇧[🎬🤖📺🎭]_dokng.com_1a292'
+  - '[0.1MB/s][496ms] 🇬🇧 英国 | GBR 5'
+  - '[0.1MB/s][1981ms] 🇳🇱 荷兰 | NLD 7'
+  - '[0.1MB/s][2257ms] 🇺🇸 美国 | USA 9'
+  - '[0.09MB/s][501ms] 🇳🇱 荷兰 | NLD'
+  - '[0.09MB/s][514ms] [freeSub#054] C🟠🇳🇱[🎬🤖📺🎭]_dokng.com_8ad42'
+  - '[0.09MB/s][682ms] [zhuhaiuk#006] US - zhuhai.uk 04'
+  - '[0.09MB/s][824ms] 🇸🇬 新加坡 | SGP'
+  - '[0.09MB/s][881ms] [freeSub#202] D🔴🇱🇹[🤖📺🎭🎪]_dokng.com_759b0'
+  - '[0.08MB/s][288ms] [freeSub#024] C🟠🇰🇷[🎬📺🎭🎪]_dokng.com_d1a6d'
+  - '[0.08MB/s][416ms] [freeSub#051] C🟠🇩🇪[🎬🤖📺🎭]_dokng.com_81ff2'
+  - '[0.08MB/s][523ms] [freeSub#088] C🟠🇨🇦[🎬🎪🎞️📦]_dokng.com_8b88'
+  - '[0.08MB/s][535ms] 🇳🇱 荷兰 | NLD 2'
+  - '[0.07MB/s][554ms] [freeSub#172] D🔴🇯🇵[🎬🤖📺🎭]_dokng.com_4920b'
+  - '[0.07MB/s][912ms] [freeSub#029] C🟠🇰🇷[🎬📺🎭🎪]_dokng.com_25606'
+  - '[0.06MB/s][431ms] [freeSub#028] C🟠🇺🇸[🎬🤖📺🎭]_dokng.com_e2d5e'
+  - '[0.06MB/s][681ms] [zhuhaiuk#018] US - zhuhai.uk 12'
+  - '[0.08MB/s][746ms] 🇸🇬 新加坡 | SGP 25'
+  - '[0.08MB/s][1670ms] 🇸🇬 新加坡 | SGP 11'
+  - '[0.07MB/s][893ms] 🇨🇿 捷克 | CZE'
+  - '[0.07MB/s][1639ms] 🇳🇱 荷兰 | NLD 15'
+  - '[0.07MB/s][1761ms] 🇸🇬 新加坡 | SGP 16'
+  - '[0.06MB/s][721ms] 🇺🇸 美国 | USA 6'
+  - '[0.06MB/s][745ms] 🇸🇬 新加坡 | SGP 14'
+  - '[0.06MB/s][1049ms] 🇩🇪 德国 | DEU 2'
+  - '[0.06MB/s][2273ms] 🇨🇭 瑞士 | CHE 2'
+  - '[0.05MB/s][414ms] [freeSub#031] C🟠🇺🇸[🎬🤖📺🎭]_dokng.com_e2c2b'
+  - '[0.05MB/s][569ms] [freeSub#044] C🟠🇬🇧[🎬🤖📺🎭]_dokng.com_fd934'
+  - '[0.05MB/s][611ms] [freeSub#086] C🟠🇨🇴[🎬🤖📺🎭]_dokng.com_c8bc1'
+  - '[0.05MB/s][645ms] 🇺🇸 美国 | USA 3'
+  - '[0.05MB/s][700ms] 🇸🇬 新加坡 | SGP 22'
+  - '[0.05MB/s][702ms] [zhuhaiuk#004] US - zhuhai.uk 03'
+  - '[0.05MB/s][1033ms] 🇸🇬 新加坡 | SGP 9'
+  - '[0.05MB/s][1496ms] 🇩🇪 德国 | DEU 5'
+  - '[0.05MB/s][1538ms] 🇺🇸 美国 | USA 21'
+  - '[0.05MB/s][1714ms] 🇸🇬 新加坡 | SGP 8'
+  - '[0.04MB/s][417ms] [freeSub#046] C🟠🇺🇸[🎬🤖📺🎭]_dokng.com_d99fa'
+  - '[0.04MB/s][419ms] [freeSub#034] C🟠🇩🇪[🎬🤖📺🎭]_dokng.com_6779f'
+  - '[0.04MB/s][627ms] 🇺🇸 美国 | USA 16'
+  - '[0.04MB/s][903ms] [freeSub#067] A🟢🇺🇸[🎬📺🎭🎪]_dokng.com_4dcf9'
+  - '[0.04MB/s][934ms] 🇳🇱 荷兰 | NLD 13'
+  - '[0.04MB/s][1153ms] 🇺🇸 美国 | USA 13'
+  - '[0.04MB/s][1773ms] 🇸🇬 新加坡 | SGP 13'
+  - '[0.03MB/s][505ms] [freeSub#030] C🟠🇰🇷[📺🎭🎪✨]_dokng.com_b7111'
+  - '[0.03MB/s][606ms] [freeSub#047] D🔴🇺🇸[🎬🤖📺🎪]_dokng.com_a88e9'
+  - '[0.03MB/s][780ms] [freeSub#183] A🟢🇷🇸[🎬🤖📺🎭]_dokng.com_602a1'
+  - '[0.03MB/s][785ms] [freeSub#213] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_042c0'
+  - '[0.03MB/s][790ms] [freeSub#459] D🔴🇺🇸_dokng.com_b39986dc'
+  - '[0.03MB/s][1654ms] 🇸🇬 新加坡 | SGP 4'
+  - '[0.02MB/s][628ms] 🇨🇴 哥伦比亚 | COL 2'
+  - '[0.02MB/s][740ms] 🇸🇬 新加坡 | SGP 20'
+  - '[0.02MB/s][760ms] [freeSub#048] A🟢🇨🇭[🎬🤖📺🎭]_dokng.com_ad565'
+  - '[0.02MB/s][799ms] [freeSub#137] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_ab091'
+  - '[0.02MB/s][819ms] [freeSub#148] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_c4137'
+  - '[0.02MB/s][826ms] [freeSub#097] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_0f8d1'
+  - '[0.02MB/s][836ms] [freeSub#071] C🟠🇱🇻[🎬🤖📺🎭]_dokng.com_1e473'
+  - '[0.02MB/s][844ms] [freeSub#167] A🟢🇺🇸[🎬🤖📺🎭]_dokng.com_0510e'
+  - '[0.02MB/s][862ms] [freeSub#058] A🟢🇨🇿[🤖📺🎭🎪]_dokng.com_6bcc9'
+  - '[0.02MB/s][1988ms] 🇸🇬 新加坡 | SGP 2'
+  - '[0.01MB/s][440ms] [freeSub#211] C🟠🇰🇷[🎬🤖📺🎭]_dokng.com_f4539'
+  - '[0.01MB/s][521ms] [freeSub#440] D🔴🇸🇬[🎬📺🎭🎪]_dokng.com_c46c9'
+  - '[0.01MB/s][670ms] [freeSub#068] A🟢🇭🇰[🎬📺🎭🎪]_dokng.com_4ef0e'
+  - '[0.01MB/s][682ms] [freeSub#090] C🟠🇩🇪[🎬🤖📺🎭]_dokng.com_f0123'
+  - '[0.01MB/s][708ms] 🇸🇬 新加坡 | SGP 18'
+  - '[0.01MB/s][718ms] [free18#015] 🇺🇸_美国_29'
+  - '[0.01MB/s][726ms] [freeSub#393] D🔴🇭🇰[🎬📺🎭🎪]_dokng.com_d85a9'
+  - '[0.01MB/s][777ms] [freeSub#250] C🟠🇺🇸[🎬🤖📺🎭]_dokng.com_a8e6d'
+  - '[0.01MB/s][778ms] [freeSub#134] A🟢🇺🇸[🎬🤖📺🎭]_dokng.com_a108a'
+  - '[0.01MB/s][782ms] [freeSub#163] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_3a778'
+  - '[0.01MB/s][787ms] [freeSub#184] A🟢🇲🇽[🎬🤖📺🎭]_dokng.com_65403'
+  - '[0.01MB/s][790ms] [freeSub#114] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_0cd2d'
+  - '[0.01MB/s][794ms] [freeSub#164] B🟡🇺🇸[🎬🤖📺🎭]_dokng.com_6d82d'
+  - '[0.01MB/s][803ms] [freeSub#191] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_bea28'
+  - '[0.01MB/s][808ms] [freeSub#227] A🟢🇲🇽[🎬🤖📺🎭]_dokng.com_b2a20'
+  - '[0.01MB/s][814ms] [freeSub#173] D🔴🇺🇸[🎬📺🎭🎪]_dokng.com_bf297'
+  - '[0.01MB/s][818ms] [freeSub#040] A🟢🇷🇺[📺🎪✨🎞️]_dokng.com_a2f8'
+  - 阿根廷-01
+  - 澳大利亚-01
+  - 奥地利-01
+  - 澳大利亚-02
+  - 澳大利亚-03
+  - 奥地利-02
+  - 奥地利-03
+  - 阿根廷-02
+  - 阿联酋-01
+  - 澳大利亚-04
+  - 阿根廷-03
+  - 阿根廷-04
+  - 澳大利亚-05
+  - 澳大利亚-06
+  - 阿根廷-05
+  - 阿根廷-06
+  - 阿联酋-02
+  - 阿根廷-07
+  - 阿根廷-08
+  - 澳大利亚-07
+  - 澳大利亚-08
+  - 澳大利亚-09
+  - 澳大利亚-10
+  - 保加利亚-01
+  - 澳大利亚-11
+  - 比利时-01
+  - 保加利亚-02
+  - 巴西-01
+  - 巴西-02
+  - 玻利维亚-01
+  - 比利时-02
+  - 比利时-03
+  - 巴西-03
+  - 巴西-04
+  - 白俄罗斯-01
+  - 加拿大-01
+  - 澳大利亚-12
+  - 加拿大-02
+  - 比利时-04
+  - 澳大利亚-13
+  - 加拿大-03
+  - 加拿大-04
+  - 加拿大-05
+  - 保加利亚-03
+  - 加拿大-06
+  - 加拿大-07
+  - 瑞士-01
+  - 瑞士-02
+  - 瑞士-03
+  - Côte d'Ivoire-01
+  - 智利-01
+  - 巴西-05
+  - 智利-02
+  - 智利-03
+  - 加拿大-08
+  - 哥伦比亚-01
+  - 哥伦比亚-02
+  - 智利-04
+  - 哥斯达黎加-01
+  - 塞浦路斯-01
+  - 加拿大-09
+  - 瑞士-04
+  - 塞浦路斯-02
+  - 德国-01
+  - 德国-02
+  - 德国-03
+  - 德国-04
+  - 德国-05
+  - 中国-01
+  - 德国-06
+  - 德国-07
+  - 中国-02
+  - 德国-08
+  - 德国-09
+  - 捷克-01
+  - 哥斯达黎加-02
+  - 捷克-02
+  - 丹麦-01
+  - 捷克-03
+  - 德国-10
+  - 德国-11
+  - 德国-12
+  - 厄瓜多尔-01
+  - 爱沙尼亚-01
+  - 爱沙尼亚-02
+  - 埃及-01
+  - 丹麦-02
+  - 丹麦-03
+  - 西班牙-01
+  - 西班牙-02
+  - 西班牙-03
+  - 西班牙-04
+  - 芬兰-01
+  - 法国-01
+  - 法国-02
+  - 法国-03
+  - 芬兰-02
+  - 丹麦-04
+  - 阿尔及利亚-01
+  - 法国-04
+  - 爱沙尼亚-03
+  - 英国-01
+  - 英国-02
+  - 英国-03
+  - 英国-04
+  - 英国-05
+  - 埃及-02
+  - 西班牙-05
+  - 英国-06
+  - 英国-07
+  - 英国-08
+  - 英国-09
+  - 英国-10
+  - 英国-11
+  - 英国-12
+  - 英国-13
+  - 格鲁吉亚-01
+  - 加纳-01
+  - 格鲁吉亚-02
+  - 希腊-01
+  - 希腊-02
+  - 希腊-03
+  - 希腊-04
+  - 危地马拉-01
+  - 英国-14
+  - 香港-01
+  - 克罗地亚-01
+  - 英国-15
+  - 匈牙利-01
+  - 克罗地亚-02
+  - 香港-02
+  - 英国-16
+  - 印度尼西亚-01
+  - 匈牙利-02
+  - 印度尼西亚-02
+  - 爱尔兰-01
+  - 印度尼西亚-03
+  - 爱尔兰-02
+  - 希腊-05
+  - 以色列-01
+  - 意大利-01
+  - 匈牙利-03
+  - 冰岛-01
+  - 印度-01
+  - 以色列-02
+  - 意大利-02
+  - 意大利-03
+  - 约旦-01
+  - 意大利-04
+  - 约旦-02
+  - 日本-01
+  - 日本-02
+  - 日本-03
+  - 日本-04
+  - 日本-05
+  - 日本-06
+  - 日本-07
+  - 印度-02
+  - 肯尼亚-01
+  - 日本-08
+  - 吉尔吉斯斯坦-01
+  - 吉尔吉斯斯坦-02
+  - 韩国-01
+  - 韩国-02
+  - 韩国-03
+  - 科威特-01
+  - 哈萨克斯坦-01
+  - 斯里兰卡-01
+  - 立陶宛-01
+  - 立陶宛-02
+  - 卢森堡-01
+  - 卢森堡-02
+  - 卢森堡-03
+  - 卢森堡-04
+  - 拉脱维亚-01
+  - 卢森堡-05
+  - 拉脱维亚-02
+  - 摩洛哥-01
+  - 摩洛哥-02
+  - 蒙古-01
+  - DIRECT
+- name: ♻️ 自动测速
+  type: url-test
+  proxies:
+  - '[0.5MB/s][722ms] [freeSub#389] D🔴🇫🇷[🎬🤖📺🎭]_dokng.com_5f7d8'
+  - '[0.38MB/s][1091ms] 🇳🇱 荷兰 | NLD 5'
+  - '[0.36MB/s][827ms] 🇭🇰 香港 | HKG 2'
+  - '[0.34MB/s][750ms] 🇳🇱 荷兰 | NLD 8'
+  - '[0.33MB/s][967ms] 🇱🇹 立陶宛 | LTU'
+  - '[0.31MB/s][1796ms] 🇳🇱 荷兰 | NLD 9'
+  - '[0.3MB/s][587ms] [freeSub#042] C🟠🇺🇸[🎬🤖📺🎭]_dokng.com_e3d9a'
+  - '[0.28MB/s][298ms] [freeSub#326] A🟢🇨🇿[🎬🤖📺🎭]_dokng.com_0a410'
+  - '[0.27MB/s][820ms] [freeSub#428] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_c757a'
+  - '[0.26MB/s][590ms] 🇺🇸 美国 | USA 5'
+  - '[0.24MB/s][497ms] [freeSub#025] C🟠🇩🇪[🎬🤖📺🎭]_dokng.com_6057b'
+  - '[0.23MB/s][1998ms] 🇺🇸 美国 | USA 23'
+  - '[0.21MB/s][1448ms] 🇩🇪 德国 | DEU'
+  - '[0.2MB/s][559ms] 🇳🇱 荷兰 | NLD 6'
+  - '[0.2MB/s][624ms] 🇯🇵 日本 | JPN'
+  - '[0.17MB/s][531ms] [freeSub#083] C🟠🇬🇧[🎬🤖📺🎭]_dokng.com_6c311'
+  - '[0.14MB/s][434ms] [freeSub#037] C🟠🇩🇪[🎬🤖📺🎭]_dokng.com_19eaa'
+  - '[0.14MB/s][645ms] 🇯🇵 日本 | JPN 6'
+  - '[0.14MB/s][873ms] 🇺🇸 美国 | USA 22'
+  - '[0.13MB/s][762ms] 🇸🇬 新加坡 | SGP 21'
+  - '[0.13MB/s][772ms] 🇭🇰 香港 | HKG 3'
+  - '[0.12MB/s][808ms] [freeSub#132] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_6e941'
+  - '[0.11MB/s][516ms] [freeSub#050] C🟠🇬🇧[🎬🤖📺🎭]_dokng.com_46d20'
+  - '[0.1MB/s][490ms] [freeSub#016] C🟠🇬🇧[🎬🤖📺🎭]_dokng.com_1a292'
+  - '[0.1MB/s][496ms] 🇬🇧 英国 | GBR 5'
+  - '[0.1MB/s][1981ms] 🇳🇱 荷兰 | NLD 7'
+  - '[0.1MB/s][2257ms] 🇺🇸 美国 | USA 9'
+  - '[0.09MB/s][501ms] 🇳🇱 荷兰 | NLD'
+  - '[0.09MB/s][514ms] [freeSub#054] C🟠🇳🇱[🎬🤖📺🎭]_dokng.com_8ad42'
+  - '[0.09MB/s][682ms] [zhuhaiuk#006] US - zhuhai.uk 04'
+  - '[0.09MB/s][824ms] 🇸🇬 新加坡 | SGP'
+  - '[0.09MB/s][881ms] [freeSub#202] D🔴🇱🇹[🤖📺🎭🎪]_dokng.com_759b0'
+  - '[0.08MB/s][288ms] [freeSub#024] C🟠🇰🇷[🎬📺🎭🎪]_dokng.com_d1a6d'
+  - '[0.08MB/s][416ms] [freeSub#051] C🟠🇩🇪[🎬🤖📺🎭]_dokng.com_81ff2'
+  - '[0.08MB/s][523ms] [freeSub#088] C🟠🇨🇦[🎬🎪🎞️📦]_dokng.com_8b88'
+  - '[0.08MB/s][535ms] 🇳🇱 荷兰 | NLD 2'
+  - '[0.07MB/s][554ms] [freeSub#172] D🔴🇯🇵[🎬🤖📺🎭]_dokng.com_4920b'
+  - '[0.07MB/s][912ms] [freeSub#029] C🟠🇰🇷[🎬📺🎭🎪]_dokng.com_25606'
+  - '[0.06MB/s][431ms] [freeSub#028] C🟠🇺🇸[🎬🤖📺🎭]_dokng.com_e2d5e'
+  - '[0.06MB/s][681ms] [zhuhaiuk#018] US - zhuhai.uk 12'
+  - '[0.08MB/s][746ms] 🇸🇬 新加坡 | SGP 25'
+  - '[0.08MB/s][1670ms] 🇸🇬 新加坡 | SGP 11'
+  - '[0.07MB/s][893ms] 🇨🇿 捷克 | CZE'
+  - '[0.07MB/s][1639ms] 🇳🇱 荷兰 | NLD 15'
+  - '[0.07MB/s][1761ms] 🇸🇬 新加坡 | SGP 16'
+  - '[0.06MB/s][721ms] 🇺🇸 美国 | USA 6'
+  - '[0.06MB/s][745ms] 🇸🇬 新加坡 | SGP 14'
+  - '[0.06MB/s][1049ms] 🇩🇪 德国 | DEU 2'
+  - '[0.06MB/s][2273ms] 🇨🇭 瑞士 | CHE 2'
+  - '[0.05MB/s][414ms] [freeSub#031] C🟠🇺🇸[🎬🤖📺🎭]_dokng.com_e2c2b'
+  - '[0.05MB/s][569ms] [freeSub#044] C🟠🇬🇧[🎬🤖📺🎭]_dokng.com_fd934'
+  - '[0.05MB/s][611ms] [freeSub#086] C🟠🇨🇴[🎬🤖📺🎭]_dokng.com_c8bc1'
+  - '[0.05MB/s][645ms] 🇺🇸 美国 | USA 3'
+  - '[0.05MB/s][700ms] 🇸🇬 新加坡 | SGP 22'
+  - '[0.05MB/s][702ms] [zhuhaiuk#004] US - zhuhai.uk 03'
+  - '[0.05MB/s][1033ms] 🇸🇬 新加坡 | SGP 9'
+  - '[0.05MB/s][1496ms] 🇩🇪 德国 | DEU 5'
+  - '[0.05MB/s][1538ms] 🇺🇸 美国 | USA 21'
+  - '[0.05MB/s][1714ms] 🇸🇬 新加坡 | SGP 8'
+  - '[0.04MB/s][417ms] [freeSub#046] C🟠🇺🇸[🎬🤖📺🎭]_dokng.com_d99fa'
+  - '[0.04MB/s][419ms] [freeSub#034] C🟠🇩🇪[🎬🤖📺🎭]_dokng.com_6779f'
+  - '[0.04MB/s][627ms] 🇺🇸 美国 | USA 16'
+  - '[0.04MB/s][903ms] [freeSub#067] A🟢🇺🇸[🎬📺🎭🎪]_dokng.com_4dcf9'
+  - '[0.04MB/s][934ms] 🇳🇱 荷兰 | NLD 13'
+  - '[0.04MB/s][1153ms] 🇺🇸 美国 | USA 13'
+  - '[0.04MB/s][1773ms] 🇸🇬 新加坡 | SGP 13'
+  - '[0.03MB/s][505ms] [freeSub#030] C🟠🇰🇷[📺🎭🎪✨]_dokng.com_b7111'
+  - '[0.03MB/s][606ms] [freeSub#047] D🔴🇺🇸[🎬🤖📺🎪]_dokng.com_a88e9'
+  - '[0.03MB/s][780ms] [freeSub#183] A🟢🇷🇸[🎬🤖📺🎭]_dokng.com_602a1'
+  - '[0.03MB/s][785ms] [freeSub#213] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_042c0'
+  - '[0.03MB/s][790ms] [freeSub#459] D🔴🇺🇸_dokng.com_b39986dc'
+  - '[0.03MB/s][1654ms] 🇸🇬 新加坡 | SGP 4'
+  - '[0.02MB/s][628ms] 🇨🇴 哥伦比亚 | COL 2'
+  - '[0.02MB/s][740ms] 🇸🇬 新加坡 | SGP 20'
+  - '[0.02MB/s][760ms] [freeSub#048] A🟢🇨🇭[🎬🤖📺🎭]_dokng.com_ad565'
+  - '[0.02MB/s][799ms] [freeSub#137] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_ab091'
+  - '[0.02MB/s][819ms] [freeSub#148] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_c4137'
+  - '[0.02MB/s][826ms] [freeSub#097] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_0f8d1'
+  - '[0.02MB/s][836ms] [freeSub#071] C🟠🇱🇻[🎬🤖📺🎭]_dokng.com_1e473'
+  - '[0.02MB/s][844ms] [freeSub#167] A🟢🇺🇸[🎬🤖📺🎭]_dokng.com_0510e'
+  - '[0.02MB/s][862ms] [freeSub#058] A🟢🇨🇿[🤖📺🎭🎪]_dokng.com_6bcc9'
+  - '[0.02MB/s][1988ms] 🇸🇬 新加坡 | SGP 2'
+  - '[0.01MB/s][440ms] [freeSub#211] C🟠🇰🇷[🎬🤖📺🎭]_dokng.com_f4539'
+  - '[0.01MB/s][521ms] [freeSub#440] D🔴🇸🇬[🎬📺🎭🎪]_dokng.com_c46c9'
+  - '[0.01MB/s][670ms] [freeSub#068] A🟢🇭🇰[🎬📺🎭🎪]_dokng.com_4ef0e'
+  - '[0.01MB/s][682ms] [freeSub#090] C🟠🇩🇪[🎬🤖📺🎭]_dokng.com_f0123'
+  - '[0.01MB/s][708ms] 🇸🇬 新加坡 | SGP 18'
+  - '[0.01MB/s][718ms] [free18#015] 🇺🇸_美国_29'
+  - '[0.01MB/s][726ms] [freeSub#393] D🔴🇭🇰[🎬📺🎭🎪]_dokng.com_d85a9'
+  - '[0.01MB/s][777ms] [freeSub#250] C🟠🇺🇸[🎬🤖📺🎭]_dokng.com_a8e6d'
+  - '[0.01MB/s][778ms] [freeSub#134] A🟢🇺🇸[🎬🤖📺🎭]_dokng.com_a108a'
+  - '[0.01MB/s][782ms] [freeSub#163] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_3a778'
+  - '[0.01MB/s][787ms] [freeSub#184] A🟢🇲🇽[🎬🤖📺🎭]_dokng.com_65403'
+  - '[0.01MB/s][790ms] [freeSub#114] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_0cd2d'
+  - '[0.01MB/s][794ms] [freeSub#164] B🟡🇺🇸[🎬🤖📺🎭]_dokng.com_6d82d'
+  - '[0.01MB/s][803ms] [freeSub#191] D🔴🇺🇸[🎬🤖📺🎭]_dokng.com_bea28'
+  - '[0.01MB/s][808ms] [freeSub#227] A🟢🇲🇽[🎬🤖📺🎭]_dokng.com_b2a20'
+  - '[0.01MB/s][814ms] [freeSub#173] D🔴🇺🇸[🎬📺🎭🎪]_dokng.com_bf297'
+  - '[0.01MB/s][818ms] [freeSub#040] A🟢🇷🇺[📺🎪✨🎞️]_dokng.com_a2f8'
+  - 阿根廷-01
+  - 澳大利亚-01
+  - 奥地利-01
+  - 澳大利亚-02
+  - 澳大利亚-03
+  - 奥地利-02
+  - 奥地利-03
+  - 阿根廷-02
+  - 阿联酋-01
+  - 澳大利亚-04
+  - 阿根廷-03
+  - 阿根廷-04
+  - 澳大利亚-05
+  - 澳大利亚-06
+  - 阿根廷-05
+  - 阿根廷-06
+  - 阿联酋-02
+  - 阿根廷-07
+  - 阿根廷-08
+  - 澳大利亚-07
+  - 澳大利亚-08
+  - 澳大利亚-09
+  - 澳大利亚-10
+  - 保加利亚-01
+  - 澳大利亚-11
+  - 比利时-01
+  - 保加利亚-02
+  - 巴西-01
+  - 巴西-02
+  - 玻利维亚-01
+  - 比利时-02
+  - 比利时-03
+  - 巴西-03
+  - 巴西-04
+  - 白俄罗斯-01
+  - 加拿大-01
+  - 澳大利亚-12
+  - 加拿大-02
+  - 比利时-04
+  - 澳大利亚-13
+  - 加拿大-03
+  - 加拿大-04
+  - 加拿大-05
+  - 保加利亚-03
+  - 加拿大-06
+  - 加拿大-07
+  - 瑞士-01
+  - 瑞士-02
+  - 瑞士-03
+  - Côte d'Ivoire-01
+  - 智利-01
+  - 巴西-05
+  - 智利-02
+  - 智利-03
+  - 加拿大-08
+  - 哥伦比亚-01
+  - 哥伦比亚-02
+  - 智利-04
+  - 哥斯达黎加-01
+  - 塞浦路斯-01
+  - 加拿大-09
+  - 瑞士-04
+  - 塞浦路斯-02
+  - 德国-01
+  - 德国-02
+  - 德国-03
+  - 德国-04
+  - 德国-05
+  - 中国-01
+  - 德国-06
+  - 德国-07
+  - 中国-02
+  - 德国-08
+  - 德国-09
+  - 捷克-01
+  - 哥斯达黎加-02
+  - 捷克-02
+  - 丹麦-01
+  - 捷克-03
+  - 德国-10
+  - 德国-11
+  - 德国-12
+  - 厄瓜多尔-01
+  - 爱沙尼亚-01
+  - 爱沙尼亚-02
+  - 埃及-01
+  - 丹麦-02
+  - 丹麦-03
+  - 西班牙-01
+  - 西班牙-02
+  - 西班牙-03
+  - 西班牙-04
+  - 芬兰-01
+  - 法国-01
+  - 法国-02
+  - 法国-03
+  - 芬兰-02
+  - 丹麦-04
+  - 阿尔及利亚-01
+  - 法国-04
+  - 爱沙尼亚-03
+  - 英国-01
+  - 英国-02
+  - 英国-03
+  - 英国-04
+  - 英国-05
+  - 埃及-02
+  - 西班牙-05
+  - 英国-06
+  - 英国-07
+  - 英国-08
+  - 英国-09
+  - 英国-10
+  - 英国-11
+  - 英国-12
+  - 英国-13
+  - 格鲁吉亚-01
+  - 加纳-01
+  - 格鲁吉亚-02
+  - 希腊-01
+  - 希腊-02
+  - 希腊-03
+  - 希腊-04
+  - 危地马拉-01
+  - 英国-14
+  - 香港-01
+  - 克罗地亚-01
+  - 英国-15
+  - 匈牙利-01
+  - 克罗地亚-02
+  - 香港-02
+  - 英国-16
+  - 印度尼西亚-01
+  - 匈牙利-02
+  - 印度尼西亚-02
+  - 爱尔兰-01
+  - 印度尼西亚-03
+  - 爱尔兰-02
+  - 希腊-05
+  - 以色列-01
+  - 意大利-01
+  - 匈牙利-03
+  - 冰岛-01
+  - 印度-01
+  - 以色列-02
+  - 意大利-02
+  - 意大利-03
+  - 约旦-01
+  - 意大利-04
+  - 约旦-02
+  - 日本-01
+  - 日本-02
+  - 日本-03
+  - 日本-04
+  - 日本-05
+  - 日本-06
+  - 日本-07
+  - 印度-02
+  - 肯尼亚-01
+  - 日本-08
+  - 吉尔吉斯斯坦-01
+  - 吉尔吉斯斯坦-02
+  - 韩国-01
+  - 韩国-02
+  - 韩国-03
+  - 科威特-01
+  - 哈萨克斯坦-01
+  - 斯里兰卡-01
+  - 立陶宛-01
+  - 立陶宛-02
+  - 卢森堡-01
+  - 卢森堡-02
+  - 卢森堡-03
+  - 卢森堡-04
+  - 拉脱维亚-01
+  - 卢森堡-05
+  - 拉脱维亚-02
+  - 摩洛哥-01
+  - 摩洛哥-02
+  - 蒙古-01
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 100
+rules:
+- MATCH,🚀 节点选择
