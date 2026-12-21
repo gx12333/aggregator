@@ -2,8 +2,8 @@ name: Daily Clash subscription and QR
 
 on:
   schedule:
-    # 08:30 Asia/Taipei (UTC+8)
-    - cron: "30 0 * * *"
+    # 05:30 China Standard Time (UTC+8)
+    - cron: "30 21 * * *"
   workflow_dispatch:
 
 permissions:
